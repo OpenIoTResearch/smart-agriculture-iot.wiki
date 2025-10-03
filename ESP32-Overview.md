@@ -53,6 +53,18 @@ These are the ESP32 features that’ll be used in this IoT Agriculture Monitorin
  - Used for communication with sensors, displays, and other modules.
  - Example: DHT11 (I²C), relay modules (GPIO), and LCD displays.
 
+## 📌 Pin Mapping Table
+
+Component | ESP32 Pin | Type | Description
+-- | -- | -- | --
+Soil Moisture Sensor | GPIO 34 | ADC Input | Reads soil moisture level 🌱
+DHT11 Sensor | GPIO 2 | Digital I/O | Measures temperature & humidity 🌡️
+Light Sensor (LDR) | GPIO 35 | ADC Input | Detects sunlight intensity ☀️
+Relay Module | GPIO 26 | Digital Out | Controls water pump 💧
+Power Supply | 3V3 / GND | Power | Battery or USB power 🔋
+
+![alt](https://github.com/user-attachments/assets/8c6df27d-295d-40e6-b965-8335a2eaaa15)
+
 ## Diagram of an ESP32 Pinout
 
 ![alt](https://github.com/user-attachments/assets/12d7cdc6-728c-4ca6-95b9-fbd323fe8209)
