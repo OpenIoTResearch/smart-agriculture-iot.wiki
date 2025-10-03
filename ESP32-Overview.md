@@ -53,7 +53,7 @@ These are the ESP32 features that’ll be used in this IoT Agriculture Monitorin
  - Used for communication with sensors, displays, and other modules.
  - Example: DHT11 (I²C), relay modules (GPIO), and LCD displays.
 
-## 📌 Pin Mapping Table
+## Pin Mapping Table
 
 Component | ESP32 Pin | Type | Description
 -- | -- | -- | --
