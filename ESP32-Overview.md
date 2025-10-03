@@ -52,3 +52,7 @@ These are the ESP32 features that’ll be used in this IoT Agriculture Monitorin
 7. UART, I²C, and SPI Interfaces
  - Used for communication with sensors, displays, and other modules.
  - Example: DHT11 (I²C), relay modules (GPIO), and LCD displays.
+
+## Diagram of an ESP32 Pinout
+
+![alt](https://github.com/user-attachments/assets/12d7cdc6-728c-4ca6-95b9-fbd323fe8209)
