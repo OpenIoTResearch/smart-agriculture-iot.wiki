@@ -1,29 +1,59 @@
-# 👋 Welcome to OpenIoTResearch
-Exploring Embedded Systems and IoT for Real-World Impact
+# 🌱 Smart Agriculture IoT  
+**An Open-Source IoT Project for Sustainable Farming**
 
-Hello! I’m an independent researcher passionate about the intersection of embedded systems and the Internet of Things (IoT) - technologies that are shaping the future of automation, sustainability, and intelligent systems.
+Welcome to the **Smart Agriculture IoT Project**, part of the [OpenIoTResearch](https://github.com/OpenIoTResearch) initiative — a research-driven effort to design affordable, scalable, and open-source IoT systems that empower small-scale farmers with data-driven insights.
 
-I began my academic journey studying Physics with Electronics at Osun State University, Nigeria, where I developed a deep interest in the science behind modern electronics. Later, I pursued a Master’s degree in Electronics and Computer Engineering at the University of Birmingham, UK, where my hands-on experience with hardware prototypes strengthened my curiosity for embedded systems and IoT-driven innovation.
+---
 
-## 🌱 My Research Focus
+## 🔍 Project Overview
 
-My work revolves around Embedded Systems, IoT-based automation, and their applications in fields like smart agriculture, environmental monitoring, and energy efficiency.
-I believe that understanding not just how to build systems but also why and how they work at a fundamental level is what makes research truly impactful.
+This project integrates **ESP32 microcontrollers**, **environmental sensors**, and **IoT communication technologies (LoRa, WiFi, GSM)** to create a low-cost smart farming solution capable of monitoring:
 
-The Smart Agriculture IoT Project is a step toward building affordable, scalable, and open-source IoT systems for improving farming practices, data collection, and sustainability in resource-limited environments.
+- 🌡️ Temperature & Humidity (DHT11)
+- 💧 Soil Moisture
+- ☀️ Light Intensity (LDR)
+- 🌦️ Weather & Irrigation Data
 
-* 👉 Read the project details in the README
-* 👉 See how to contribute
-* 👉 Explore the research abstract and proposal
+The system supports **multi-node scalability**, enabling several sensor units to communicate with a central gateway for farm-wide monitoring.
 
-## 🤝 Collaboration & Research Opportunities
+---
 
-I am open to collaboration with researchers, developers, and institutions working on related areas.
-My long-term goal is to pursue a Ph.D. in Embedded Systems and IoT — deepening my understanding and contributing to open, sustainable innovation in this field.
+## 🧠 Research Objective
 
-If you’re a researcher, academic institution, or tech innovator interested in collaboration, feel free to connect or open a discussion on GitHub.
+The project explores how **embedded systems** and **IoT architectures** can improve **agricultural productivity**, **resource management**, and **environmental sustainability** — especially in **resource-limited regions**.
 
-## 💬 Personal Note
+> “The goal is not just to build technology, but to make technology *accessible* and *understandable*.”
 
-> “I don’t just want to build devices — I want to understand their design, logic, and impact.
-Research for me is not just invention, but comprehension.”
+---
+
+## 🚀 Get Started
+
+- 📘 [Read the Project README →](https://github.com/OpenIoTResearch/smart-agriculture-iot#readme)
+- 🧭 [Explore the Research Abstract →](https://github.com/OpenIoTResearch/smart-agriculture-iot/wiki/Abstract)
+- 🧩 [Contribute to the Project →](https://github.com/OpenIoTResearch/smart-agriculture-iot/blob/main/CONTRIBUTING.md)
+- 📊 [View the Roadmap →](https://github.com/OpenIoTResearch/smart-agriculture-iot/wiki/Roadmap)
+
+---
+
+## 🧑‍🔬 Researcher
+
+**Project Lead:** Juliet Nkwor  
+**Research Alias:** [OpenIoTResearch](https://github.com/OpenIoTResearch)  
+**Focus Areas:** Embedded Systems • IoT • Smart Agriculture • Sustainable Automation  
+**Affiliation:** Independent Researcher  
+**Contact:** contact@example.com  
+
+---
+
+## 🤝 Join the Research
+
+This project welcomes:
+- Contributors interested in IoT, embedded systems, and sustainability  
+- Researchers exploring affordable IoT solutions  
+- Collaborators from universities, labs, and tech communities  
+
+💬 Feel free to open a discussion or contribute via GitHub!
+
+---
+
+✨ *Smart Agriculture IoT — where open research meets practical innovation.*
