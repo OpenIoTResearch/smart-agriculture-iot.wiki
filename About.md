@@ -12,11 +12,11 @@ With rising concerns about **climate change**, **water scarcity**, and **ineffic
 
 My motivation stems from a lifelong curiosity about how **hardware intelligence** can solve everyday problems.
 
-Having studied **Physics with Electronics** at *Osun State University, Nigeria*, and later **Electronics and Computer Engineering** at the *University of Birmingham, UK*, I developed a deep passion for **embedded systems** — and their growing convergence with **IoT**.
+Having studied **Physics with Electronics** at *Osun State University, Nigeria*, and later **Electronics and Computer Engineering** at the *University of Birmingham, UK*, I developed a deep passion for **embedded systems** - and their growing convergence with **IoT**.
 
-> “The future of embedded systems lies in connectivity — where physical systems communicate, learn, and adapt.”
+> “The future of embedded systems lies in connectivity - where physical systems communicate, learn, and adapt.”
 
-This project is a step toward that vision — building **low-cost IoT architectures** that are open, educational, and globally accessible.
+This project is a step toward that vision - building **low-cost IoT architectures** that are open, educational, and globally accessible.
 
 ---
 
@@ -48,7 +48,7 @@ The Smart Agriculture IoT project is part of a broader goal to **pursue Ph.D. re
 ### 📫 Contact
 
 **Juliet Nkwor**  
-Independent Researcher — [OpenIoTResearch](https://github.com/OpenIoTResearch)  
+Independent Researcher - [OpenIoTResearch](https://github.com/OpenIoTResearch)  
 📧 contact@example.com  
 
 ---
